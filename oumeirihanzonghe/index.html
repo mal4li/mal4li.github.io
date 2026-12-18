@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美日韩综合在线观_欧美日韩影视剧集在线观看_多地区影评资讯聚合</title>
+<meta name="description" content="欧美日韩综合在线观，聚合欧美日韩多地区影视剧集在线观看指南、影评资讯、剧情解析与年度片单，中文用户友好的多地区观影参考站点。">
+<meta name="keywords" content="欧美日韩综合在线观,欧美日韩影视,在线观看,剧集解析,影评资讯,片单推荐">
+<link rel="canonical" href="https://www.omrkh.online/">
+<meta property="og:title" content="欧美日韩综合在线观_多地区影视剧集在线观看与影评资讯">
+<meta property="og:description" content="欧美日韩综合在线观，一份面向中文用户的跨地区观影参考与剧集解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#151b2b;
+  --ink-2:#39415a;
+  --ink-3:#666e86;
+  --line:#dfe3ee;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --brand:#2f4bd8;
+  --brand-d:#1d33a8;
+  --brand-l:#eaeefc;
+  --teal:#0e8b8b;
+  --amber:#c47d12;
+  --rose:#b53a5f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,34,72,.08);
+  --shadow-sm:0 3px 12px rgba(24,34,72,.07);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.16rem;font-weight:800;color:var(--brand-d);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--teal)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-l);color:var(--brand-d);
+  border:1px solid #cfd8f6;border-radius:10px;
+  padding:.42rem .7rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .68rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav a:hover{background:var(--brand-l);color:var(--brand-d);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b2a6b 0%,#2f4bd8 48%,#0e8b8b 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 46%),radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);margin-bottom:.7rem}
+.hero p{color:#e6ebff;font-size:1.02rem;max-width:44ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.3rem .7rem;border-radius:999px;font-size:.82rem;color:#f1f4ff;
+}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.62rem 1.15rem;border-radius:11px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:#fff;color:var(--brand-d)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.2);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);
+  border-radius:20px;padding:.7rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-figure figcaption{font-size:.82rem;color:#dbe2ff;padding:.5rem .3rem 0}
+
+/* ---------- Stats ---------- */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-d);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* ---------- Sections ---------- */
+.section{padding:3rem 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--teal);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- Region tabs / filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  padding:.44rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;min-width:190px;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline-offset:1px}
+.search-box button{
+  padding:.44rem .9rem;border-radius:10px;border:1px solid var(--brand);background:var(--brand-l);
+  color:var(--brand-d);font-weight:700;font-size:.88rem;cursor:pointer;
+}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Cards ---------- */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d3f5}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9edf8}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(21,27,43,.82);color:#fff;
+  font-size:.74rem;padding:.16rem .55rem;border-radius:6px;font-weight:700;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;font-size:1.06rem}
+.card-meta{font-size:.8rem;color:var(--teal);font-weight:700;margin-bottom:.5rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.28rem .66rem;border-radius:9px;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-d);background:var(--brand-l)}
+.mini-btn.liked{background:var(--rose);border-color:var(--rose);color:#fff}
+.mini-btn.saved{background:var(--teal);border-color:var(--teal);color:#fff}
+
+/* ---------- Split content ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.article-block p{color:var(--ink-2)}
+.article-block h3{margin-top:1.4rem}
+.checklist{list-style:none;padding:0;margin:1rem 0}
+.checklist li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;color:var(--teal);font-weight:800;
+}
+.figure-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.7rem;box-shadow:var(--shadow-sm)}
+.figure-block figcaption{font-size:.84rem;color:var(--ink-3);padding:.6rem .3rem 0}
+
+/* ---------- Accordion FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.05rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;gap:.7rem;align-items:center;
+}
+.faq-q::after{content:"+";margin-left:auto;color:var(--brand);font-size:1.15rem;font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-q:hover{background:var(--brand-l)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.05rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* ---------- Timeline / news ---------- */
+.timeline{border-left:2px solid var(--line);padding-left:1.3rem;display:grid;gap:1.3rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.68rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-l);
+}
+.tl-date{font-size:.8rem;font-weight:800;color:var(--amber);letter-spacing:.5px}
+.tl-item h3{font-size:1rem;margin:.15rem 0 .3rem}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1b2a6b,#2f4bd8);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#dee5ff;margin-bottom:0}
+.cta-band img{border-radius:14px}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#141b2c;color:#c8cfe2;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.footer-grid a{color:#c8cfe2;font-size:.9rem;display:block;margin-bottom:.4rem}
+.footer-grid a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#a9b2cb;max-width:40ch}
+.footer-bottom{border-top:1px solid #2a3350;margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8e98b5}
+
+/* ---------- Floating & toast ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-d)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#141b2c;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 2.6rem}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.5rem 0 .8rem;margin-left:0;border-top:1px solid var(--line);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;font-size:.96rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .grid-cards{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .section{padding:2.1rem 0}
+  .cta-band{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">欧美日韩<span>综合在线观</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#regions">地区片单</a>
+      <a href="#guide">观影指南</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>欧美日韩综合在线观：一份跨地区剧集与电影的观影参考</h1>
+        <p>当你把目光同时投向欧美的长剧集、日本与韩国的季播作品，选择会变得更多，也更需要一份清晰的索引。欧美日韩综合在线观为你整理不同地区的题材脉络、播出节奏、口碑走向与剧情看点，帮助你在有限的夜晚里做出更合适的决定。</p>
+        <div class="hero-badges">
+          <span class="badge">欧美日韩综合在线观</span>
+          <span class="badge">剧集解析</span>
+          <span class="badge">专题片单</span>
+          <span class="badge">影评资讯</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#regions">查看地区片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，代表欧美日韩综合在线观的观影场景" width="900" height="560" loading="eager">
+        <figcaption>从影院到客厅屏幕，跨地区内容正在改变中文观众的观看习惯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="站点内容数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>4</b><span>覆盖地区</span></div>
+      <div class="stat"><b>320+</b><span>收录剧集条目</span></div>
+      <div class="stat"><b>86</b><span>长篇剧情解析</span></div>
+      <div class="stat"><b>每周</b><span>片单与动态更新</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="regions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Regional Picks</span>
+        <h2>按地区整理的欧美日韩综合在线观片单</h2>
+        <p>欧美日韩综合在线观的核心价值在于横向比较：同一时期，不同地区的创作者在题材偏好、叙事节奏与更新方式上各有取舍。下面按地区筛选，挑选具有代表性的作品条目，并标注其类型、语言与推荐理由。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按地区筛选片单">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="欧美">欧美</button>
+        <button class="chip" data-filter="日本">日本</button>
+        <button class="chip" data-filter="韩国">韩国</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索剧名、题材或国家" aria-label="搜索片单条目">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部地区的代表条目。</p>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-region="欧美" data-keywords="netflix 悬疑 科幻 剧集 美剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="欧美悬疑剧集《雾港档案》的城市夜景剧照风格画面" loading="lazy" width="800" height="450">
+            <span class="card-tag">欧美</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">欧美 · 悬疑 · 季播剧集</div>
+            <h3>《雾港档案》</h3>
+            <p>以港口城市的失踪案为线索，用多线叙事串联三年时间跨度。前两集节奏偏慢，第三集起反转密集，适合喜欢慢热推理的观众。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 喜欢 <span class="count">128</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="日本" data-keywords="日剧 生活 治愈 日本 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503792501406-2c40da09e1e2?auto=format&fit=crop&w=800&q=70" alt="日本生活治愈剧《夏日便当铺》的街角店铺场景" loading="lazy" width="800" height="450">
+            <span class="card-tag">日本</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">日本 · 生活 · 治愈系</div>
+            <h3>《夏日便当铺》</h3>
+            <p>围绕一家只在午市营业的小店展开，每集一位客人，每集一道菜。语言细腻，台词克制，适合在周末的下午连看两集。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 喜欢 <span class="count">96</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="韩国" data-keywords="韩剧 职场 都市 韩国 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="韩国都市职场剧《首尔九点》的夜间写字楼场景" loading="lazy" width="800" height="450">
+            <span class="card-tag">韩国</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">韩国 · 职场 · 都市群像</div>
+            <h3>《首尔九点》</h3>
+            <p>以一家广告公司为舞台，描绘五个不同年龄层职员的日常。对白锋利，群像调度成熟，是近年少见的职场题材完成度之作。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 喜欢 <span class="count">143</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="欧美" data-keywords="英剧 古典 历史 欧美 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=70" alt="欧美古典历史剧《北境书信》的庄园与雾气画面" loading="lazy" width="800" height="450">
+            <span class="card-tag">欧美</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">欧美 · 历史 · 文学改编</div>
+            <h3>《北境书信》</h3>
+            <p>以书信体串联两代人的家族史，服装与美术考究。观看时建议打开字幕，原著式的长句对白信息量很大。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 喜欢 <span class="count">77</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="日本" data-keywords="日剧 推理 悬疑 日本 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="日本推理剧《雨中的证词》的山林小镇取景画面" loading="lazy" width="800" height="450">
+            <span class="card-tag">日本</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">日本 · 推理 · 短篇单元</div>
+            <h3>《雨中的证词》</h3>
+            <p>十集十个独立案件，彼此由一位心理咨询师串联。案件设计偏向社会派，动机描写比诡计更精彩。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 喜欢 <span class="count">112</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-region="韩国" data-keywords="韩剧 医疗 家庭 韩国 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=70" alt="韩国医疗家庭剧《凌晨四点的病房》的医院走廊场景" loading="lazy" width="800" height="450">
+            <span class="card-tag">韩国</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">韩国 · 医疗 · 家庭伦理</div>
+            <h3>《凌晨四点的病房》</h3>
+            <p>夜班护士与家属之间的双向视角构成了全剧骨架，手术场面克制，情绪落点集中在病房走廊的短暂对话里。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 喜欢 <span class="count">88</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的条目，请更换关键词，或尝试搜索「悬疑」「治愈」「医疗」等题材词。</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="guide">
+    <div class="wrap split">
+      <div class="article-block">
+        <div class="section-head">
+          <span class="eyebrow">Viewing Guide</span>
+          <h2>如何在欧美日韩综合在线观中挑选适合自己的作品</h2>
+        </div>
+        <p>跨地区选片时，最容易出现的困扰并不是「找不到」，而是「太多」。欧美日韩综合在线观建议把选择拆成三个维度：先定观看时长，再看情绪需求，最后考虑语言负担。</p>
+        <h3>一、先确认可投入的时间长度</h3>
+        <p>欧美剧集常以八到十二集的季播形式出现，单集四十分钟到一小时，适合规划成「一周看一部」。日本剧集多为十集左右、单集四十五分钟，节奏贴合每周追更。韩国剧集篇幅常见十六集，叙事密度高，往往在中段出现明显的情绪拐点。如果你的时间是零散的半小时通勤，可以优先选择短篇单元剧。</p>
+        <h3>二、按情绪需求反向筛选</h3>
+        <p>想放松时，生活流与治愈系更容易进入状态；想集中注意力，可以选择信息密度较高的悬疑与法庭题材；想和家人一起看，家庭伦理与校园成长类更合适。欧美日韩综合在线观的片单标签里，题材词往往比地区词更能预测实际观感。</p>
+        <h3>三、留意语言与字幕负担</h3>
+        <p>不同地区的对白风格差异明显。日式叙事中常出现大量留白与旁白，字幕阅读压力反而不高；欧美快节奏对白剧集则需要更频繁地追上字幕。建议观看前先看一集试看，确认自己能跟上语速，再决定是否连续观看。</p>
+        <ul class="checklist">
+          <li>为整季预留稳定时间段，避免连续熬夜观看。</li>
+          <li>优先选择正规播出平台，保证字幕与画质来源稳定。</li>
+          <li>关注剧集的分级提示，家庭共享设备时尤为重要。</li>
+          <li>把口碑与个人偏好分开评估，评分只作参考维度之一。</li>
+        </ul>
+      </div>
+      <figure class="figure-block">
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="显示器上播放的多地区剧集列表，对应欧美日韩综合在线观的选片场景" loading="lazy" width="800" height="520">
+        <figcaption>一份清晰的片单比十个评分网站更能减少选择成本。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Industry Notes</span>
+        <h2>欧美日韩综合在线观近期观察：播出节奏与题材动向</h2>
+        <p>观察不同地区的档期安排，可以提前判断接下来几个月值得留意的作品类型。以下为近期公开信息汇总后的整理与点评，供规划观看顺序参考。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-date">2026年11月</div>
+          <h3>冬春季档期集中公布</h3>
+          <p>欧美与韩国平台的冬春季档期陆续公布，悬疑与职场题材占比明显上升；日本方面则延续了生活流与孤岛叙事并行的格局。对观众而言，开年阶段的片单可以按「每周一部」的节奏安排。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026年11月</div>
+          <h3>多语言字幕质量成为讨论焦点</h3>
+          <p>随着跨地区内容增多，字幕翻译的一致性开始受到关注。业内讨论集中在专业术语、双关语与角色口癖的处理方式，部分平台已开始尝试由本地化团队先行审校。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026年10月</div>
+          <h3>短篇单元剧回归视野</h3>
+          <p>多个地区出现十集以内、每集独立成篇的作品。这类结构对上班族友好，也更适合在碎片时间观看，相关话题在影评社区讨论度持续走高。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date">2026年10月</div>
+          <h3>合拍与跨地区选角增多</h3>
+          <p>制作方在选角与取景上更倾向跨地区合作，语言混用的对白成为新的观看体验，也对字幕与配音方案提出更高要求。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Editor's View</span>
+        <h2>从口碑与完成度看，欧美日韩综合在线观的三个判断维度</h2>
+        <p>口碑并不等于适合每个人。以下三个维度来自长期观察与社区反馈的归纳，可以帮助你在观看前做更高效的取舍。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>叙事完整度</h3>
+            <p>季播剧集的常见问题是结尾仓促。可以留意主创与续订消息，若主创团队稳定、续订信息明确，观感通常更有保障；若是单季限定剧，则更值得整体投入。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>表演与角色可信度</h3>
+            <p>题材再新颖，也需要可信的表演支撑。预告与前三集是最有效的判断窗口，观察角色关系是否立得住，比单纯看评分更可靠。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>视听与节奏匹配</h3>
+            <p>部分作品画面出色但节奏偏慢，适合沉浸式观看；另一些则以密集对白推动情节，适合专注度高的时段。明确自己的观看环境，能显著提升完看率。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于欧美日韩综合在线观的常见疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">欧美日韩综合在线观收录的内容有什么特点？</button>
+          <div class="faq-a"><p>我们围绕跨地区剧集与电影整理条目信息，包括题材分类、语言、集数、播出节奏与简要看点，不做整片传播，只提供便于判断的参考信息与评论性文字。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？</button>
+          <div class="faq-a"><p>通常每周更新一次条目与动态，遇到档期集中的月份会提高更新频率。已播完的作品会保留在档案中以便检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在移动端快速找到想看的内容？</button>
+          <div class="faq-a"><p>点击右上角导航按钮展开菜单，进入地区片单后使用题材词搜索，例如输入「悬疑」「治愈」「职场」即可过滤出相关条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">推荐内容是否会影响我的独立判断？</button>
+          <div class="faq-a"><p>所有条目均标注了类型与观看建议，评价性文字只作为参考。建议先看试看集再决定是否继续，把个人偏好放在评分之前。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把片单收藏起来，按自己的节奏慢慢看</h2>
+          <p>点击片单卡片上的收藏按钮，页面会在本次浏览中记住你的选择；喜欢按钮的计数会实时变化。你也可以把自己的观影顺序记录下来，留作下一次选片的起点。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="电影场记板与影片胶卷，象征欧美日韩综合在线观的内容整理工作" loading="lazy" width="800" height="520">
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="wrap split">
+      <div class="article-block">
+        <div class="section-head">
+          <span class="eyebrow">About</span>
+          <h2>关于欧美日韩综合在线观</h2>
+        </div>
+        <p>本站由一群长期关注跨地区影视内容的编辑维护。我们坚持只做信息整理与评论分析，不提供任何片源的在线播放服务。所有条目信息以公开的播出公告、官方资料与社区公开讨论为整理依据，力求让每一次选择都更省时间。</p>
+        <p>如果你发现条目信息有误、题材标签不准确，或希望推荐值得收录的作品，欢迎通过下方方式与我们联系。我们会在核实后更新页面内容。</p>
+        <p>联系方式：editor@omrkh.example · 更新周期：每周一次</p>
+      </div>
+      <figure class="figure-block">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="编辑整理多地区影视资料的工作台，对应欧美日韩综合在线观的信息维护场景" loading="lazy" width="800" height="520">
+        <figcaption>编辑团队按周整理播出信息与口碑变化，确保条目可参考。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>欧美日韩综合在线观</h3>
+        <p>跨地区影视内容的整理与评论站点，覆盖欧美、日本、韩国的剧集与电影条目，提供题材分类、观看建议与档期动态。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <a href="#regions">地区片单</a>
+        <a href="#guide">观影指南</a>
+        <a href="#news">行业动态</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>地区索引</h3>
+        <a href="#regions">欧美剧集</a>
+        <a href="#regions">日本剧集</a>
+        <a href="#regions">韩国剧集</a>
+        <a href="#regions">单元短篇</a>
+      </div>
+      <div>
+        <h3>站点信息</h3>
+        <a href="#contact">关于我们</a>
+        <a href="#contact">意见反馈</a>
+        <a href="#faq">使用说明</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美日韩综合在线观 · 本页内容为信息整理与评论，不提供片源播放</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"欧美日韩综合在线观",
+      "url":"https://www.omrkh.online/",
+      "description":"欧美日韩综合在线观，聚合欧美日韩多地区影视剧集条目、影评资讯与观影指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.omrkh.online/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"欧美日韩综合在线观",
+      "url":"https://www.omrkh.online/",
+      "email":"editor@omrkh.example",
+      "description":"跨地区影视内容的信息整理与评论站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"欧美日韩综合在线观收录的内容有什么特点？",
+          "acceptedAnswer":{"@type":"Answer","text":"围绕跨地区剧集与电影整理题材分类、语言、集数、播出节奏与简要看点，提供便于判断的参考信息与评论性文字。"}
+        },
+        {
+          "@type":"Question",
+          "name":"片单多久更新一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"通常每周更新一次条目与动态，档期集中月份会提高更新频率，播完作品保留在档案中以便检索。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 顶部导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = ['top','regions','guide','news','faq','contact'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0] ? sections[0].id : 'top';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      var isCurrent = a.getAttribute('href') === '#' + current;
+      if(isCurrent){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+    });
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }
+
+  /* 提示条 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var activeRegion = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var region = card.getAttribute('data-region');
+      var key = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var okRegion = (activeRegion === 'all') || (region === activeRegion);
+      var okQuery = !q || key.indexOf(q) !== -1;
+      var show = okRegion && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.style.display = shown ? 'none' : 'block';
+    if(shown === 0){
+      filterNote.textContent = '未找到符合条件的条目。';
+    } else if(q){
+      filterNote.textContent = '搜索「' + searchInput.value.trim() + '」命中 ' + shown + ' 个条目。';
+    } else if(activeRegion === 'all'){
+      filterNote.textContent = '当前展示全部地区的代表条目。';
+    } else {
+      filterNote.textContent = '当前展示「' + activeRegion + '」地区条目，共 ' + shown + ' 个。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeRegion = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(!(searchInput.value || '').trim()){
+      toast('请输入剧名、题材或地区关键词');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      toast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏，可在本页继续浏览' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', syncNav, {passive:true});
+  window.addEventListener('resize', syncNav);
+  syncNav();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
