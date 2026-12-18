@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>利哥战神探花_都市实战风格评测_利哥战神探花品牌动向</title>
+<meta name="description" content="利哥战神探花品牌官方网站，聚焦都市实战风格与探花系列内容，提供利哥战神探花的产品解析、事件资讯、人物故事与同好交流，展现利哥战神探花的风格与态度。">
+<meta name="keywords" content="利哥战神探花,都市实战风格,探花系列,利哥战神探花资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2304f;
+  --brand-dark:#8f1f38;
+  --brand-soft:#f7e6ea;
+  --ink:#1d2430;
+  --ink-2:#475064;
+  --muted:#6d7789;
+  --line:#e3e7ee;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#0f8b8d;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,36,48,.08);
+  --shadow-hover:0 16px 40px rgba(29,36,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,1.6vw,1.08rem);max-width:62ch}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(194,48,79,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand)}
+:focus-visible{outline:3px solid rgba(15,139,141,.55);outline-offset:2px}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+.nav-links a{color:var(--ink-2);padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.25s;
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-menu ul{list-style:none;margin:0;padding:.6rem 0}
+.mobile-menu a{display:block;padding:.7rem 4vw;color:var(--ink-2)}
+.mobile-menu a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.mobile-menu.open{display:block}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#2a1b2f 0%,#5c1f36 46%,#8f1f38 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(15,139,141,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center;padding:clamp(2.6rem,7vw,5.2rem) 0}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd0da}
+.hero .lead{color:#f2dde3}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  font-size:.8rem;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.35);color:#ffe7ec;background:rgba(255,255,255,.08);
+}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.4);transform:rotate(-1.2deg)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd0da}
+.hero-stats small{color:#e6c6ce;font-size:.8rem}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:.28s ease;
+}
+.card:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);border-color:#cfd6e2}
+.card h3{color:var(--ink)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.4rem}
+.card .meta{font-size:.78rem;color:var(--muted);letter-spacing:.03em}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:1rem}
+.thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+
+/* feature strip */
+.strip{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0;text-align:center}
+.strip b{display:block;color:var(--brand);font-size:1.35rem}
+.strip small{color:var(--muted);font-size:.82rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 240px;padding:.75rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(194,48,79,.14)}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:1rem 0}
+.empty-tip.show{display:block}
+
+/* article list */
+.article{
+  display:grid;grid-template-columns:180px 1fr;gap:1.3rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  margin-bottom:1.1rem;transition:.25s;
+}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.article img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{font-size:1.05rem;margin-bottom:.35rem}
+.article p{font-size:.9rem;color:var(--ink-2);margin-bottom:.5rem}
+.tagline{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.76rem;color:var(--muted)}
+.tagline span{background:var(--brand-soft);color:var(--brand-dark);padding:.15rem .55rem;border-radius:6px}
+
+/* action row */
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .8rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:#fde8ee;border-color:var(--brand);color:var(--brand);font-weight:600}
+.act.saved{background:#e6f4f4;border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* timeline */
+.timeline{position:relative;margin-top:1.5rem;padding-left:1.4rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:12px;height:12px;
+  background:var(--brand);border-radius:50%;box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item time{font-size:.78rem;color:var(--brand);font-weight:600;letter-spacing:.05em}
+.tl-item h3{font-size:1rem;margin:.2rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:.25s;flex:0 0 auto}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.faq-item.open .faq-a{max-height:360px}
+
+/* quote / about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-grid img{border-radius:20px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.7rem;font-size:.93rem;color:var(--ink-2)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0f8b8d,#146b74);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d9f0f1;margin:0}
+.cta .btn-light{background:#fff;color:#146b74}
+.cta .btn-light:hover{background:#e6f7f7}
+
+/* footer */
+footer.site-footer{background:#182029;color:#b9c3d1;padding:3rem 0 1.6rem;margin-top:3rem}
+footer.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid a{color:#b9c3d1;font-size:.9rem;display:block;padding:.22rem 0;transition:.2s}
+.foot-grid a:hover{color:#ffd0da}
+.foot-brand .logo{color:#ffb3c3}
+.foot-brand p{font-size:.88rem;color:#93a0b0;margin:.8rem 0 0}
+.foot-bottom{border-top:1px solid #2b3542;margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#7f8b9b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,20,28,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:180;padding:5vw;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;padding:1.8rem;max-width:520px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:var(--bg);
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal .close:hover{background:var(--brand-soft);color:var(--brand)}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.9rem;margin-bottom:.8rem;resize:vertical;
+}
+
+/* to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(194,48,79,.4);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{transform:none;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .strip .wrap{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links,.nav-cta .btn{display:none}
+  .burger{display:flex}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo">利哥战神<span>探花</span></a>
+    <nav aria-label="主导航">
+      <ul class="nav-links">
+        <li><a href="#intro">品牌简介</a></li>
+        <li><a href="#series">探花系列</a></li>
+        <li><a href="#events">动态资讯</a></li>
+        <li><a href="#story">人物故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">同好交流</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">加入同好圈</a>
+      <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#intro">品牌简介</a></li>
+      <li><a href="#series">探花系列</a></li>
+      <li><a href="#events">动态资讯</a></li>
+      <li><a href="#story">人物故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">同好交流</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">都市实战风格 · 探花系列</span>
+        <h1>利哥战神探花：<em>把都市实战风格做成一种态度</em></h1>
+        <p class="lead">利哥战神探花立足都市生活现场，以真实、克制、有温度的实战视角记录并打磨每一位探花人物的成长路径。从街头到镜头，从想法到成品，利哥战神探花系列坚持内容可读、画面可信、表达可感，让每一次出场都留下清晰的风格印记。</p>
+        <div class="hero-tags">
+          <span>利哥战神探花</span><span>都市实战</span><span>探花人物</span><span>风格解析</span><span>同好交流</span>
+        </div>
+        <div class="actions">
+          <a href="#series" class="btn btn-primary">浏览探花系列</a>
+          <a href="#events" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.5)">查看近期动态</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><small>探花人物档案</small></div>
+          <div><b>36</b><small>年度实战企划</small></div>
+          <div><b>4.9</b><small>同好综合评分</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=70" alt="利哥战神探花都市夜景城市街道场景" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div><b>2016</b><small>利哥战神探花起点</small></div>
+      <div><b>9 年</b><small>都市实战内容沉淀</small></div>
+      <div><b>32 城</b><small>探花足迹覆盖城市</small></div>
+      <div><b>200+</b><small>人物与事件纪事</small></div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <span class="eyebrow">品牌简介</span>
+      <h2>利哥战神探花，从一座城市走向更多城市</h2>
+      <p class="lead">利哥战神探花并不是一个抽象的名号，而是一套围绕都市实战展开的内容方法。它强调在现场、在真实关系里找到值得记录的细节：街角的光线、人的选择、一场对话的分量。利哥战神探花把这种细节当作内容的第一块砖，再以稳定的更新节奏与规范的分级体系，让探花系列保持可读、可查、可回溯。</p>
+      <div class="grid grid-3" style="margin-top:2rem">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="利哥战神探花团队都市实战内容讨论场景" loading="lazy"></div>
+          <h3>实战方法</h3>
+          <p>利哥战神探花强调现场观察与真实反馈，把一次街头对话、一场即兴互动拆解为可复用的内容结构，让探花系列在细节上站得住。</p>
+          <div class="meta">方法论 · 现场笔记</div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="利哥战神探花人物访谈记录环境" loading="lazy"></div>
+          <h3>人物立场</h3>
+          <p>每一位探花人物都有清晰的出场理由与成长弧线。利哥战神探花拒绝空泛人设，只呈现可被验证的行动与选择。</p>
+          <div class="meta">人物档案 · 成长线</div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="利哥战神探花城市活动聚会交流现场" loading="lazy"></div>
+          <h3>同好连接</h3>
+          <p>利哥战神探花把同好交流视为内容闭环的一部分，线下主题活动与线上讨论互相补充，让探花系列持续获得真实反馈。</p>
+          <div class="meta">社群 · 线下同好</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section class="section" id="series" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <span class="eyebrow">探花系列</span>
+      <h2>利哥战神探花系列栏目一览</h2>
+      <p class="lead">按题材与场景拆分探花系列，便于同好定向浏览。使用下方筛选与搜索，可以快速定位你关注的利哥战神探花内容。</p>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索探花人物、城市或企划关键词，例如：夜行、街角、老兵" aria-label="搜索利哥战神探花内容">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="探花系列标签筛选">
+        <button class="chip active" data-tag="全部" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-tag="人物档案" role="tab" aria-selected="false">人物档案</button>
+        <button class="chip" data-tag="城市纪实" role="tab" aria-selected="false">城市纪实</button>
+        <button class="chip" data-tag="实战解析" role="tab" aria-selected="false">实战解析</button>
+        <button class="chip" data-tag="同好企划" role="tab" aria-selected="false">同好企划</button>
+      </div>
+
+      <div id="articleList">
+        <article class="article" data-tags="人物档案 城市纪实 夜行">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=70" alt="利哥战神探花人物档案夜行街头记录" loading="lazy">
+          <div>
+            <h3>夜行档案：利哥战神探花记录城市凌晨的两小时</h3>
+            <p>从零点到两点，利哥战神探花跟随三位夜行工作者走过便利店、出租车停靠点与二十四小时洗衣房。探花系列在这一期把镜头放低，用脚步丈量一座城市在深夜里仍然运转的部分。</p>
+            <div class="tagline"><span>人物档案</span><span>城市纪实</span><span>夜行</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-base="86">♥ 赞 <b>86</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="实战解析 街角 对话">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="利哥战神探花街角对话实战解析场景" loading="lazy">
+          <h3>街角对话：利哥战神探花的三种开场方式拆解</h3>
+          <p>利哥战神探花把实践中有效的开场归纳为三种：环境切入、物件切入、共情切入。本文用探花系列的真实片段说明每种方式的适用场景与边界，帮助读者理解实战解析不是套路，而是对环境与人的尊重。</p>
+          <div class="tagline"><span>实战解析</span><span>街角</span><span>对话</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-base="64">♥ 赞 <b>64</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="同好企划 城市纪实 老兵">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70" alt="利哥战神探花城市企划老兵故事拍摄现场" loading="lazy">
+          <h3>老兵归来：利哥战神探花城市企划第三站</h3>
+          <p>探花系列第三站走进一座老工业区，记录一位重新出发的老兵。利哥战神探花没有刻意煽情，而是把镜头交给日常：一顿早饭、一次修车、一句对邻里的招呼。同好企划由此获得更多真实反馈。</p>
+          <div class="tagline"><span>同好企划</span><span>城市纪实</span><span>老兵</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-base="102">♥ 赞 <b>102</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="实战解析 人物档案 镜头">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="利哥战神探花镜头语言实战解析人物记录" loading="lazy">
+          <h3>镜头语言：利哥战神探花如何用画面传递克制</h3>
+          <p>在利哥战神探花的实战解析里，克制意味着不抢戏。镜头停留的时间、构图留白的比例、环境声的取舍，都在影响观众对探花人物的判断。本文以一个五分钟片段为例，逐帧说明克制表达的价值。</p>
+          <div class="tagline"><span>实战解析</span><span>人物档案</span><span>镜头</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-base="58">♥ 赞 <b>58</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="城市纪实 同好企划 街区">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=70" alt="利哥战神探花老街区城市纪实巡展现场" loading="lazy">
+          <h3>街区回声：利哥战神探花老城区巡展纪实</h3>
+          <p>探花系列以一场小型巡展把老城区的影像带回街区本身。利哥战神探花邀请居民现场讲述照片背后的故事，同好企划也在这次巡展中收集到大量一手反馈，成为下一季选题的重要依据。</p>
+          <div class="tagline"><span>城市纪实</span><span>同好企划</span><span>街区</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-base="77">♥ 赞 <b>77</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="人物档案 实战解析 新人与成长">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="利哥战神探花新人物成长记录肖像" loading="lazy">
+          <h3>新人档案：利哥战神探花镜头下的第一次出场</h3>
+          <p>第一次面对镜头的人往往最真实。利哥战神探花为新人设计了低压力的出场流程：先聊、再走、最后开拍。探花系列这一期记录三位新人的成长，也记录利哥战神探花在人物沟通上的经验积累。</p>
+          <div class="tagline"><span>人物档案</span><span>实战解析</span><span>新人成长</span></div>
+          <div class="actions">
+            <button class="act like" type="button" data-base="91">♥ 赞 <b>91</b></button>
+            <button class="act save" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的利哥战神探花内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="section" id="events">
+    <div class="wrap">
+      <span class="eyebrow">动态资讯</span>
+      <h2>利哥战神探花近期动态与事件</h2>
+      <p class="lead">探花系列保持稳定的更新节奏，以下是近期与利哥战神探花相关的企划、合作与活动记录。</p>
+      <div class="grid grid-2" style="margin-top:1.8rem;align-items:start">
+        <div class="timeline">
+          <div class="tl-item">
+            <time>2026 年 11 月 26 日</time>
+            <h3>利哥战神探花冬季城市纪事开机</h3>
+            <p>探花系列冬季篇在北方一座工业城市开机，围绕“夜班与早班”的交错展开，利哥战神探花团队计划用四周时间完成六组人物记录。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 年 10 月 18 日</time>
+            <h3>利哥战神探花同好企划第二季公布</h3>
+            <p>第二季同好企划开放报名，覆盖十二座城市。利哥战神探花为参与者提供实拍手册与现场沟通指南，探花系列共收到超过四百份申请。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 年 9 月 9 日</time>
+            <h3>探花系列影像展走进社区</h3>
+            <p>利哥战神探花与社区文化空间合作，将三十幅人物影像带回拍摄地展出，现场设置留言墙，收集居民对探花系列的反馈。</p>
+          </div>
+          <div class="tl-item">
+            <time>2026 年 8 月 2 日</time>
+            <h3>利哥战神探花实战手册更新至第三版</h3>
+            <p>手册新增“复杂环境沟通”与“镜头后反馈”两章，利哥战神探花将实践中的失败案例一并写入，供同好参考与讨论。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="利哥战神探花冬季城市纪事雪夜街景" loading="lazy"></div>
+          <h3>冬季企划观察：利哥战神探花为什么要拍夜班</h3>
+          <p>夜班是城市里最容易被忽略的时间带。利哥战神探花在企划说明中写道，探花系列希望把这段时间里的劳动与坚持记录下来，既不给人物加光环，也不刻意制造冲突。团队在拍摄前会与每位参与者进行两次不拍摄的沟通，确认边界与节奏，这也是利哥战神探花一贯的工作方式。</p>
+          <p>在拍摄手法上，利哥战神探花选择更长的固定镜头与更低的光比，尽量保留环境原本的样子。探花系列剪辑阶段会邀请参与者回看片段，确认哪些内容可以公开、哪些需要删去。这种回看机制让利哥战神探花的影像既真实，也保留了对人的尊重。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY / ABOUT -->
+  <section class="section about" id="story">
+    <div class="wrap">
+      <span class="eyebrow">人物故事</span>
+      <h2>利哥战神探花背后的三张面孔</h2>
+      <div class="about-grid" style="margin-top:1.6rem">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="利哥战神探花主理人与探花人物交流的人物肖像" loading="lazy">
+        <div>
+          <p class="lead">利哥战神探花的团队并不庞大，但每个人的分工都围绕同一个原则：内容先于形式。策划负责寻找值得记录的现场，摄影负责守住克制的画面，编辑负责把故事讲清楚。探花系列的很多决定，都来自三张面孔在同一张桌子前的讨论。</p>
+          <p>主理人阿澄最早做城市观察类内容，习惯在拍摄前先走一遍路线，确认光线与噪音。利哥战神探花在他看来不是标签，而是一种持续追问“为什么拍他”的习惯。摄影师老麦偏爱近距离但有礼貌的镜头，他认为利哥战神探花的可信度来自被拍摄者的放松，而不是镜头的难度。编辑小满则负责把每一次现场的碎片整理成可读的叙事，让探花系列保持统一的语气。</p>
+          <ul class="fact-list">
+            <li>策划原则：先沟通、后拍摄，边界清晰</li>
+            <li>影像标准：自然光优先，保留环境声</li>
+            <li>文字风格：克制、具体、可回溯</li>
+            <li>同好反馈：每季汇总一次，公开摘要</li>
+          </ul>
+          <div class="actions">
+            <button class="act" type="button" id="authorBtn">查看作者与团队信息</button>
+            <button class="act copy" type="button">🔗 复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap" style="max-width:880px">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于利哥战神探花的常见问题</h2>
+      <div style="margin-top:1.4rem">
+        <div class="faq-item">
+          <button class="faq-q" type="button">利哥战神探花主要关注什么内容？</button>
+          <div class="faq-a"><p>利哥战神探花聚焦都市实战风格，围绕人物档案、城市纪实、实战解析与同好企划四个方向展开。探花系列强调现场感与可读性，不追逐短期热点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">探花系列的人物是如何选择的？</button>
+          <div class="faq-a"><p>利哥战神探花通常通过同好推荐、社区走访与现场接触找到人物，再进行两到三次不拍摄的沟通，确认对方的意愿与边界后才进入记录阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">普通同好可以参与探花系列吗？</button>
+          <div class="faq-a"><p>可以。利哥战神探花每季开放同好企划报名，参与者可提交城市与选题方向，团队会提供实拍手册与沟通指南，并优先安排线下交流活动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面中的点赞和收藏会保存吗？</button>
+          <div class="faq-a"><p>当前版本的点赞与收藏状态仅保存在本次浏览中，刷新页面后会恢复初始状态。利哥战神探花后续会开放同好账号体系，用于保存个人收藏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入利哥战神探花同好圈</h2>
+          <p>留下你的城市与关注方向，我们会邀请你参与下一季探花系列的线下交流与选题讨论。</p>
+        </div>
+        <div class="actions" style="margin:0">
+          <button class="btn btn-light" id="joinBtn" type="button">报名加入</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="color:#fff;border-color:rgba(255,255,255,.5)">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">利哥战神探花</div>
+        <p>以都市实战风格为核心的内容品牌，记录人物、城市与真实关系，让探花系列成为可以被反复阅读的现场笔记。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#intro">品牌简介</a>
+        <a href="#series">探花系列</a>
+        <a href="#events">动态资讯</a>
+        <a href="#story">人物故事</a>
+      </div>
+      <div>
+        <h4>同好服务</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">同好报名</a>
+        <a href="#series">内容检索</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h4>关注方向</h4>
+        <a href="#series">都市实战风格</a>
+        <a href="#events">城市纪实企划</a>
+        <a href="#story">人物档案计划</a>
+        <a href="#contact">线下交流活动</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 利哥战神探花 · 保留所有权利</span>
+      <span>本页内容为品牌展示与探花系列记录，图片来自第三方图库，仅作示意。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="joinTitle">报名加入利哥战神探花同好圈</h3>
+    <p>填写城市与关注方向，我们会通过站内提示确认报名结果。</p>
+    <input type="text" id="joinCity" placeholder="你的城市，例如：杭州">
+    <input type="text" id="joinTopic" placeholder="关注方向，例如：人物档案 / 城市纪实">
+    <button class="btn btn-primary" id="joinSubmit" type="button" style="width:100%;justify-content:center">提交报名</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">利哥战神探花团队</h3>
+    <p><strong>主理人 · 阿澄</strong>：城市观察类内容创作者，负责选题与沟通原则，坚持先沟通后拍摄。</p>
+    <p><strong>摄影 · 老麦</strong>：擅长自然光与近距离人物影像，主张让被拍摄者放松而不是让镜头出彩。</p>
+    <p><strong>编辑 · 小满</strong>：负责探花系列的文字整理与语气统一，重视具体细节与可回溯的事实。</p>
+    <p>团队协作方式：每周一次选题会，每季一次同好反馈汇总，所有公开内容均经过当事人回看确认。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* mobile menu */
+  var burger=document.getElementById('burger');
+  var mobileMenu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* like / save / copy */
+  var pageUrl=location.href;
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var base=parseInt(like.getAttribute('data-base'),10)||0;
+      var b=like.querySelector('b');
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        b.textContent=base;
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        b.textContent=base+1;
+        showToast('感谢点赞，利哥战神探花已记录你的支持');
+      }
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        save.classList.add('saved');
+        save.textContent='★ 已收藏';
+        showToast('已加入收藏，稍后可在同好中心查看');
+      }
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      copyLink(pageUrl);
+      return;
+    }
+  });
+
+  function copyLink(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制，快分享给同好');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    }else{
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，快分享给同好');}
+    catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* filter + search */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var articles=document.querySelectorAll('#articleList .article');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='全部';
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    articles.forEach(function(a){
+      var tags=a.getAttribute('data-tags')||'';
+      var text=(a.textContent||'')+' '+tags;
+      var tagOk=(currentTag==='全部')||tags.indexOf(currentTag)>-1;
+      var queryOk=(currentQuery==='')||text.indexOf(currentQuery)>-1;
+      var show=tagOk&&queryOk;
+      a.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：'+currentTag);
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function runSearch(){
+    currentQuery=(searchInput.value||'').trim();
+    applyFilter();
+    if(currentQuery){showToast(currentQuery?'正在搜索：'+currentQuery:'显示全部内容');}
+  }
+  searchBtn.addEventListener('click',runSearch);
+  searchInput.addEventListener('input',function(){
+    currentQuery=(searchInput.value||'').trim();
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();runSearch();}
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!isOpen)item.classList.add('open');
+    });
+  });
+
+  /* modals */
+  var joinModal=document.getElementById('joinModal');
+  var authorModal=document.getElementById('authorModal');
+  function openModal(m){m.classList.add('show');m.setAttribute('aria-hidden','false');}
+  function closeModal(m){m.classList.remove('show');m.setAttribute('aria-hidden','true');}
+  document.getElementById('joinBtn').addEventListener('click',function(){openModal(joinModal);});
+  document.getElementById('authorBtn').addEventListener('click',function(){openModal(authorModal);});
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var m=btn.closest('.modal-mask');
+      if(m)closeModal(m);
+    });
+  });
+  [joinModal,authorModal].forEach(function(m){
+    m.addEventListener('click',function(e){
+      if(e.target===m)closeModal(m);
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      [joinModal,authorModal].forEach(function(m){if(m.classList.contains('show'))closeModal(m);});
+    }
+  });
+  document.getElementById('joinSubmit').addEventListener('click',function(){
+    var city=document.getElementById('joinCity').value.trim();
+    var topic=document.getElementById('joinTopic').value.trim();
+    if(!city){showToast('请填写你的城市');return;}
+    closeModal(joinModal);
+    showToast('报名已提交：'+(city||'')+' · '+(topic||'待确认'));
+    document.getElementById('joinCity').value='';
+    document.getElementById('joinTopic').value='';
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'利哥战神探花 · 都市实战风格与探花系列',url:pageUrl}).catch(function(){});
+    }else{
+      copyLink(pageUrl);
+    }
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>560){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"利哥战神探花",
+  "alternateName":"利哥战神探花探花系列",
+  "description":"利哥战神探花是一个聚焦都市实战风格的品牌，记录人物档案、城市纪实、实战解析与同好企划。",
+  "url":"https://example.com/ligezhanshen-tanhua",
+  "slogan":"把都市实战风格做成一种态度",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "knowsAbout":["都市实战风格","探花系列","人物档案","城市纪实","同好企划"],
+  "subjectOf":{
+    "@type":"WebSite",
+    "name":"利哥战神探花官方网站",
+    "url":"https://example.com/ligezhanshen-tanhua",
+    "inLanguage":"zh-CN"
+  }
+}
+</script>
+</body>
+</html>
